@@ -1,0 +1,48 @@
+# Python bytecode and cache folders
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit local settings
+.streamlit/
+
+# Test, coverage, and build output
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Local environment files
+.env
+.env.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Generated reports and exports
+backup_guardian_report.txt
+backup_guardian_file_list.csv
+backup_guardian_checksum.csv
+backup_guardian_checksums.csv
+backup_guardian_duplicates.csv
